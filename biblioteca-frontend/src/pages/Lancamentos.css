@@ -1,0 +1,106 @@
+.lancamentos {
+  min-height: 100vh;
+  padding-top: var(--nav-h);
+}
+
+/* Hero */
+.lancamentos__hero {
+  padding: 4rem 2rem 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.lancamentos__hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--new-badge);
+  margin-bottom: 1.2rem;
+}
+
+.lancamentos__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--new-badge);
+  box-shadow: 0 0 8px var(--new-badge);
+  animation: blink 1.5s ease-in-out infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+.lancamentos__title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 900;
+  line-height: 1;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.lancamentos__title--accent {
+  color: var(--new-badge);
+  font-style: italic;
+}
+
+.lancamentos__subtitle {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* Content */
+.lancamentos__content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem 5rem;
+}
+
+/* Grid — linha horizontal nos lançamentos */
+.lancamentos__grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.25rem;
+}
+
+.lancamentos__item {
+  position: relative;
+  animation: fadeUp 0.5s ease both;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.lancamentos__rank {
+  position: absolute;
+  top: -12px;
+  left: -8px;
+  z-index: 10;
+  font-family: 'Playfair Display', serif;
+  font-size: 0.75rem;
+  font-weight: 900;
+  color: var(--accent);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 2px 7px;
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 900px) {
+  .lancamentos__grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .lancamentos__hero { padding: 2.5rem 1rem 2rem; }
+  .lancamentos__content { padding: 0 1rem 3rem; }
+  .lancamentos__grid { grid-template-columns: repeat(2, 1fr); gap: 0.875rem; }
+}

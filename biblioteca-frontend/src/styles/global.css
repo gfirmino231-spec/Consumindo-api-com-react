@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap');
+
+:root {
+  --bg: #0d0d0f;
+  --bg-card: #141416;
+  --bg-card-hover: #1c1c1f;
+  --border: #2a2a2e;
+  --border-hover: #4a4a52;
+  --accent: #e8c97e;
+  --accent-dim: rgba(232, 201, 126, 0.12);
+  --accent-glow: rgba(232, 201, 126, 0.25);
+  --text-primary: #f0ede8;
+  --text-secondary: #9896a0;
+  --text-muted: #5c5a64;
+  --new-badge: #c45c3a;
+  --new-badge-glow: rgba(196, 92, 58, 0.3);
+  --nav-h: 72px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--border-hover); }
+
+/* Selection */
+::selection { background: var(--accent-dim); color: var(--accent); }
